@@ -222,7 +222,8 @@ const apps = [
     },
     category: "Utilities",
     description: {
-      en: "Lock and unlock PDF files with a password. Protect sensitive documents, control access to your files, and securely manage your PDFs with an easy-to-use password protection tool.",
+
+      en: "Lock and unlock PDF files with a password. Protect sensitive documents and securely manage your PDFs with an easy-to-use password protection tool.",
 
       zh: "使用密码锁定和解锁 PDF 文件。保护敏感文档，控制文件访问权限，并通过简单易用的密码保护工具安全管理 PDF 文件。",
 
