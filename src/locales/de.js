@@ -1,7 +1,5 @@
 const de = {
-  // =========================
   // APPS PAGE
-  // =========================
 
   officialApps: "Offizielle CH TECH GIANT Apps",
 
@@ -28,8 +26,6 @@ const de = {
   size: "Größe",
 
   googlePlay: "Google Play",
-
-  apk: "APK",
 
   noApps: "Keine Anwendungen gefunden",
 

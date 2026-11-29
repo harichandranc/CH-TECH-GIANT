@@ -29,8 +29,6 @@ const ko = {
 
   googlePlay: "Google Play",
 
-  apk: "APK",
-
   noApps: "애플리케이션을 찾을 수 없습니다",
 
   noAppsDesc: "다른 키워드로 검색해 보세요.",

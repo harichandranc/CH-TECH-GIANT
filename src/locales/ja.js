@@ -29,8 +29,6 @@ const ja = {
 
   googlePlay: "Google Play",
 
-  apk: "APK",
-
   noApps: "アプリケーションが見つかりません",
 
   noAppsDesc: "別のキーワードで検索してみてください。",

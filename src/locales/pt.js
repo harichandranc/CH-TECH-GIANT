@@ -29,8 +29,6 @@ const pt = {
 
   googlePlay: "Google Play",
 
-  apk: "APK",
-
   noApps: "Nenhum Aplicativo Encontrado",
 
   noAppsDesc: "Tente pesquisar com outra palavra-chave.",

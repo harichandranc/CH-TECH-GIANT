@@ -29,8 +29,6 @@ const zh = {
 
   googlePlay: "Google Play",
 
-  apk: "APK",
-
   noApps: "未找到应用程序",
 
   noAppsDesc: "请尝试使用其他关键词搜索。",

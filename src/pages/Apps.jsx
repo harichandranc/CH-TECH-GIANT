@@ -704,21 +704,6 @@ const Apps = () => {
 
                     </a>
 
-                    {app.apk && (
-                      <a
-                        href={app.apk}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center justify-center gap-2 rounded-xl border border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-black font-bold h-12 transition duration-300"
-                      >
-
-                        <FaDownload />
-
-                        {t.apk}
-
-                      </a>
-                    )}
-
                   </div>
 
                 </div>
