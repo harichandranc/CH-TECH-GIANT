@@ -27,7 +27,7 @@ const books = [
     category: "Coloring Book",
     audience: "Ages 3–8",
     cover: "images/books/cuteanimals.webp",
-    amazonUrl: "https://a.co/d/0dzPZBGa", // Replace with the published Amazon book URL.
+    amazonUrl: "https://a.co/d/0dzPZBGa", 
   },
   {
     title: "Kids Puzzle Book",
@@ -37,7 +37,7 @@ const books = [
     category: "Puzzle Book",
     audience: "Ages 4–8",
     cover: "images/books/puzzlebook.webp",
-    amazonUrl: "https://a.co/d/0bViX16q", // Replace with the published Amazon book URL.
+    amazonUrl: "https://a.co/d/0bViX16q",
   },
   {
     title: "500 AI Prompts for Everything",
@@ -46,8 +46,8 @@ const books = [
       "A collection of practical prompts for writing, studying, business, content creation, planning, and everyday tasks.",
     category: "AI Prompt Guide",
     audience: "General Readers",
-    cover: "images/books/500-ai-prompts.webp",
-    amazonUrl: "https://a.co/d/0fGzV16q", // Replace with the published Amazon book URL.
+    cover: "images/books/500promptbook.webp",
+    amazonUrl: "https://a.co/d/05CtCNOO",
   },
 ];
 
