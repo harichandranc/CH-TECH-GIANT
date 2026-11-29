@@ -222,13 +222,19 @@ const apps = [
     },
     category: "Utilities",
     description: {
-      en: "Lock and unlock PDF files with a password.",
-      zh: "使用密码对 PDF 文件进行加密和解密。",
-      es: "Protege y desbloquea archivos PDF mediante una contraseña.",
-      pt: "Proteja e desbloqueie arquivos PDF usando uma senha.",
-      de: "Sperren und entsperren Sie PDF-Dateien mit einem Passwort.",
-      ko: "비밀번호를 사용하여 PDF 파일을 잠그거나 잠금을 해제하세요.",
-      ja: "パスワードを使用してPDFファイルをロックまたはロック解除できます。",
+      en: "Lock and unlock PDF files with a password. Protect sensitive documents, control access to your files, and securely manage your PDFs with an easy-to-use password protection tool.",
+
+      zh: "使用密码锁定和解锁 PDF 文件。保护敏感文档，控制文件访问权限，并通过简单易用的密码保护工具安全管理 PDF 文件。",
+
+      es: "Bloquea y desbloquea archivos PDF con una contraseña. Protege documentos confidenciales, controla el acceso a tus archivos y administra tus PDF de forma segura con una herramienta fácil de usar.",
+
+      pt: "Bloqueie e desbloqueie arquivos PDF com uma senha. Proteja documentos confidenciais, controle o acesso aos seus arquivos e gerencie seus PDFs com segurança usando uma ferramenta fácil de usar.",
+
+      de: "Sperren und entsperren Sie PDF-Dateien mit einem Passwort. Schützen Sie vertrauliche Dokumente, kontrollieren Sie den Zugriff auf Ihre Dateien und verwalten Sie Ihre PDFs sicher mit einem benutzerfreundlichen Tool.",
+
+      ko: "비밀번호로 PDF 파일을 잠그거나 잠금을 해제하세요. 민감한 문서를 보호하고 파일 접근을 제어하며 사용하기 쉬운 비밀번호 보호 도구로 PDF를 안전하게 관리할 수 있습니다.",
+
+      ja: "パスワードを使用してPDFファイルをロックまたはロック解除できます。機密文書を保護し、ファイルへのアクセスを管理して、使いやすいパスワード保護ツールでPDFを安全に管理できます。",
     },
     image: "/projects/pdf_lock_unlock.webp",
     playStore:
