@@ -46,7 +46,7 @@ const books = [
       "A collection of practical prompts for writing, studying, business, content creation, planning, and everyday tasks.",
     category: "AI Prompt Guide",
     audience: "General Readers",
-    cover: "images/books/500promptai.webp",
+    cover: "images/books/500promptai.jpg",
     amazonUrl: "https://a.co/d/04av0G0v",
   },
 ];
