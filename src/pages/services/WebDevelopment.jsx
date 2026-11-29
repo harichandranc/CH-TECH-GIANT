@@ -109,7 +109,7 @@ const webCategories = [
   {
     id: 1,
     title: "Business Website Development",
-    image: "/images/web-categories/business.png",
+    image: "/images/web-categories/business.webp",
     description:
       "Professional business websites designed to establish a strong digital presence, showcase services, generate leads, and build customer trust.",
     features: [
@@ -124,7 +124,7 @@ const webCategories = [
   {
     id: 2,
     title: "Corporate Website Development",
-    image: "/images/web-categories/corporate.png",
+    image: "/images/web-categories/corporate.webp",
     description:
       "Modern corporate websites for established companies, organizations, and enterprises with professional branding, scalable architecture, and powerful content management.",
     features: [
@@ -139,7 +139,7 @@ const webCategories = [
   {
     id: 3,
     title: "Portfolio Website Development",
-    image: "/images/web-categories/portfolio.png",
+    image: "/images/web-categories/portfolio.webp",
     description:
       "Creative portfolio websites for individuals, designers, developers, photographers, agencies, and professionals to showcase their work online.",
     features: [
@@ -154,7 +154,7 @@ const webCategories = [
   {
     id: 4,
     title: "E-Commerce Website Development",
-    image: "/images/web-categories/ecommerce.png",
+    image: "/images/web-categories/ecommerce.webp",
     description:
       "Complete online shopping platforms with product management, secure checkout, payment integration, order tracking, and customer accounts.",
     features: [
@@ -169,7 +169,7 @@ const webCategories = [
   {
     id: 5,
     title: "Online Store Development",
-    image: "/images/web-categories/online-store.png",
+    image: "/images/web-categories/online-store.webp",
     description:
       "Modern online stores designed to provide seamless shopping experiences with product discovery, checkout, promotions, and order management.",
     features: [
@@ -184,7 +184,7 @@ const webCategories = [
   {
     id: 6,
     title: "Multi-Vendor Marketplace",
-    image: "/images/web-categories/marketplace.png",
+    image: "/images/web-categories/marketplace.webp",
     description:
       "Scalable multi-vendor marketplaces connecting multiple sellers and customers with vendor dashboards, commissions, orders, and analytics.",
     features: [
@@ -199,7 +199,7 @@ const webCategories = [
   {
     id: 7,
     title: "Real Estate Website",
-    image: "/images/web-categories/real-estate.png",
+    image: "/images/web-categories/real-estate.webp",
     description:
       "Property listing platforms for real estate companies, agents, builders, and property owners with advanced search and location-based discovery.",
     features: [
@@ -214,7 +214,7 @@ const webCategories = [
   {
     id: 8,
     title: "Hotel Booking Website",
-    image: "/images/web-categories/hotel.png",
+    image: "/images/web-categories/hotel.webp",
     description:
       "Hotel and resort websites with room listings, availability management, booking systems, online payments, and guest services.",
     features: [
@@ -229,7 +229,7 @@ const webCategories = [
   {
     id: 9,
     title: "Restaurant Website",
-    image: "/images/web-categories/restaurant.png",
+    image: "/images/web-categories/restaurant.webp",
     description:
       "Modern restaurant websites that showcase menus, locations, reservations, online ordering, promotions, and customer reviews.",
     features: [
@@ -244,7 +244,7 @@ const webCategories = [
   {
     id: 10,
     title: "Food Delivery Website",
-    image: "/images/web-categories/food-delivery.png",
+    image: "/images/web-categories/food-delivery.webp",
     description:
       "Food delivery platforms connecting customers, restaurants, and delivery partners with ordering, payments, tracking, and management features.",
     features: [
@@ -259,7 +259,7 @@ const webCategories = [
   {
     id: 11,
     title: "Grocery Delivery Website",
-    image: "/images/web-categories/grocery.png",
+    image: "/images/web-categories/grocery.webp",
     description:
       "Online grocery platforms with product catalogs, inventory management, shopping carts, scheduled delivery, and secure payments.",
     features: [
@@ -274,7 +274,7 @@ const webCategories = [
   {
     id: 12,
     title: "Healthcare Website",
-    image: "/images/web-categories/healthcare.png",
+    image: "/images/web-categories/healthcare.webp",
     description:
       "Secure healthcare websites for hospitals, clinics, doctors, and healthcare organizations with patient-focused digital services.",
     features: [
@@ -289,7 +289,7 @@ const webCategories = [
   {
     id: 13,
     title: "Hospital Website",
-    image: "/images/web-categories/hospital.png",
+    image: "/images/web-categories/hospital.webp",
     description:
       "Professional hospital websites with department information, doctor profiles, appointment booking, services, and patient resources.",
     features: [
@@ -304,7 +304,7 @@ const webCategories = [
   {
     id: 14,
     title: "Medical Website",
-    image: "/images/web-categories/medical.png",
+    image: "/images/web-categories/medical.webp",
     description:
       "Modern medical websites for doctors, clinics, specialists, and healthcare providers with professional service presentation and appointment features.",
     features: [
@@ -319,7 +319,7 @@ const webCategories = [
   {
     id: 15,
     title: "Education Website",
-    image: "/images/web-categories/education.png",
+    image: "/images/web-categories/education.webp",
     description:
       "Educational websites for schools, colleges, coaching institutes, and training organizations with courses, admissions, resources, and student services.",
     features: [
@@ -334,7 +334,7 @@ const webCategories = [
   {
     id: 16,
     title: "College Website",
-    image: "/images/web-categories/college.png",
+    image: "/images/web-categories/college.webp",
     description:
       "Complete college websites providing departments, courses, faculty information, admissions, notices, events, and academic resources.",
     features: [
@@ -349,7 +349,7 @@ const webCategories = [
   {
     id: 17,
     title: "School Website",
-    image: "/images/web-categories/school.png",
+    image: "/images/web-categories/school.webp",
     description:
       "Modern school websites with academic information, admissions, announcements, events, faculty profiles, and parent resources.",
     features: [
@@ -364,7 +364,7 @@ const webCategories = [
   {
     id: 18,
     title: "Learning Management System",
-    image: "/images/web-categories/lms.png",
+    image: "/images/web-categories/lms.webp",
     description:
       "Powerful LMS platforms that allow organizations to manage courses, learning content, assessments, students, and progress tracking.",
     features: [
@@ -379,7 +379,7 @@ const webCategories = [
   {
     id: 19,
     title: "Job Portal Website",
-    image: "/images/web-categories/job-portal.png",
+    image: "/images/web-categories/job-portal.webp",
     description:
       "Recruitment platforms connecting employers and job seekers with job listings, applications, resumes, employer dashboards, and notifications.",
     features: [
@@ -394,7 +394,7 @@ const webCategories = [
   {
     id: 20,
     title: "Recruitment Website",
-    image: "/images/web-categories/recruitment.png",
+    image: "/images/web-categories/recruitment.webp",
     description:
       "Custom recruitment platforms designed to streamline candidate management, job postings, interviews, applications, and hiring workflows.",
     features: [
@@ -409,7 +409,7 @@ const webCategories = [
   {
     id: 21,
     title: "News & Magazine Website",
-    image: "/images/web-categories/news.png",
+    image: "/images/web-categories/news.webp",
     description:
       "Fast and content-rich news and magazine websites with categories, articles, search, authors, media galleries, and publishing tools.",
     features: [
@@ -424,7 +424,7 @@ const webCategories = [
   {
     id: 22,
     title: "Blog Website Development",
-    image: "/images/web-categories/blog.png",
+    image: "/images/web-categories/blog.webp",
     description:
       "SEO-friendly blog platforms designed for businesses, publishers, creators, and individuals to publish and manage content effectively.",
     features: [
@@ -439,7 +439,7 @@ const webCategories = [
   {
     id: 23,
     title: "Membership Website",
-    image: "/images/web-categories/membership.png",
+    image: "/images/web-categories/membership.webp",
     description:
       "Membership platforms with user registration, subscription plans, restricted content, profiles, payments, and member management.",
     features: [
@@ -454,7 +454,7 @@ const webCategories = [
   {
     id: 24,
     title: "Community Website",
-    image: "/images/web-categories/community.png",
+    image: "/images/web-categories/community.webp",
     description:
       "Interactive community platforms where users can create profiles, participate in discussions, join groups, share content, and communicate.",
     features: [
@@ -469,7 +469,7 @@ const webCategories = [
   {
     id: 25,
     title: "Social Networking Website",
-    image: "/images/web-categories/social.png",
+    image: "/images/web-categories/social.webp",
     description:
       "Social networking platforms with user profiles, posts, feeds, messaging, communities, notifications, and real-time interactions.",
     features: [
@@ -484,7 +484,7 @@ const webCategories = [
   {
     id: 26,
     title: "Forum Website Development",
-    image: "/images/web-categories/forum.png",
+    image: "/images/web-categories/forum.webp",
     description:
       "Discussion and knowledge-sharing platforms with topics, threads, user profiles, moderation, search, and community engagement.",
     features: [
@@ -499,7 +499,7 @@ const webCategories = [
   {
     id: 27,
     title: "Event Management Website",
-    image: "/images/web-categories/event.png",
+    image: "/images/web-categories/event.webp",
     description:
       "Event management websites for conferences, workshops, exhibitions, and public events with registrations, tickets, schedules, and attendee management.",
     features: [
@@ -514,7 +514,7 @@ const webCategories = [
   {
     id: 28,
     title: "Booking & Reservation Website",
-    image: "/images/web-categories/booking.png",
+    image: "/images/web-categories/booking.webp",
     description:
       "Online booking platforms for hotels, services, appointments, events, travel, and other businesses with real-time availability.",
     features: [
@@ -529,7 +529,7 @@ const webCategories = [
   {
     id: 29,
     title: "Appointment Booking Website",
-    image: "/images/web-categories/appointment.png",
+    image: "/images/web-categories/appointment.webp",
     description:
       "Appointment scheduling websites for doctors, consultants, salons, professionals, and service businesses with calendar-based booking.",
     features: [
@@ -544,7 +544,7 @@ const webCategories = [
   {
     id: 30,
     title: "Service Business Website",
-    image: "/images/web-categories/services.png",
+    image: "/images/web-categories/services.webp",
     description:
       "Lead-generating websites for service businesses such as agencies, consultants, repair companies, contractors, and professional service providers.",
     features: [
@@ -559,7 +559,7 @@ const webCategories = [
   {
     id: 31,
     title: "Directory Website",
-    image: "/images/web-categories/directory.png",
+    image: "/images/web-categories/directory.webp",
     description:
       "Business and service directory websites that organize listings with categories, search, filtering, maps, reviews, and user submissions.",
     features: [
@@ -574,7 +574,7 @@ const webCategories = [
   {
     id: 32,
     title: "Classifieds Website",
-    image: "/images/web-categories/classifieds.png",
+    image: "/images/web-categories/classifieds.webp",
     description:
       "Online classified platforms where users can publish, search, manage, and respond to advertisements across multiple categories.",
     features: [
@@ -589,7 +589,7 @@ const webCategories = [
   {
     id: 33,
     title: "CRM Web Application",
-    image: "/images/web-categories/crm.png",
+    image: "/images/web-categories/crm.webp",
     description:
       "Custom CRM web applications that help businesses manage leads, customers, sales pipelines, tasks, communication, and reports.",
     features: [
@@ -604,7 +604,7 @@ const webCategories = [
   {
     id: 34,
     title: "ERP Web Application",
-    image: "/images/web-categories/erp.png",
+    image: "/images/web-categories/erp.webp",
     description:
       "Enterprise web applications integrating business operations such as finance, HR, inventory, sales, purchasing, and reporting.",
     features: [
@@ -619,7 +619,7 @@ const webCategories = [
   {
     id: 35,
     title: "HRMS Web Application",
-    image: "/images/web-categories/hrms.png",
+    image: "/images/web-categories/hrms.webp",
     description:
       "Human Resource Management Systems for employee records, attendance, leave, payroll, recruitment, and workforce management.",
     features: [
@@ -634,7 +634,7 @@ const webCategories = [
   {
     id: 36,
     title: "Inventory Management System",
-    image: "/images/web-categories/inventory.png",
+    image: "/images/web-categories/inventory.webp",
     description:
       "Web-based inventory management systems that simplify stock control, purchasing, suppliers, warehouses, and inventory reporting.",
     features: [
@@ -649,7 +649,7 @@ const webCategories = [
   {
     id: 37,
     title: "Hospital Management System",
-    image: "/images/web-categories/hospital-management.png",
+    image: "/images/web-categories/hms.webp",
     description:
       "Complete hospital management platforms for managing patients, doctors, appointments, billing, departments, staff, and reports.",
     features: [
@@ -664,7 +664,7 @@ const webCategories = [
   {
     id: 38,
     title: "School Management System",
-    image: "/images/web-categories/school-management.png",
+    image: "/images/web-categories/school-management.webp",
     description:
       "Web-based school management systems that automate student records, attendance, fees, examinations, communication, and academic operations.",
     features: [
@@ -679,7 +679,7 @@ const webCategories = [
   {
     id: 39,
     title: "College Management System",
-    image: "/images/web-categories/college-management.png",
+    image: "/images/web-categories/college-management.webp",
     description:
       "Complete college management platforms for students, faculty, departments, attendance, examinations, fees, and academic administration.",
     features: [
@@ -694,7 +694,7 @@ const webCategories = [
   {
     id: 40,
     title: "Billing & POS System",
-    image: "/images/web-categories/pos.png",
+    image: "/images/web-categories/pos.webp",
     description:
       "Point-of-sale and billing web applications for retail stores, restaurants, businesses, and service providers with inventory integration.",
     features: [
@@ -709,7 +709,7 @@ const webCategories = [
   {
     id: 41,
     title: "Accounting Web Application",
-    image: "/images/web-categories/accounting.png",
+    image: "/images/web-categories/accounting.webp",
     description:
       "Accounting platforms for managing invoices, expenses, payments, customers, financial records, and business reports.",
     features: [
@@ -724,7 +724,7 @@ const webCategories = [
   {
     id: 42,
     title: "Project Management System",
-    image: "/images/web-categories/project-management.png",
+    image: "/images/web-categories/project-management.webp",
     description:
       "Project management web applications for planning projects, assigning tasks, tracking progress, managing teams, and generating reports.",
     features: [
@@ -739,7 +739,7 @@ const webCategories = [
   {
     id: 43,
     title: "Customer Portal",
-    image: "/images/web-categories/customer-portal.png",
+    image: "/images/web-categories/customer-portal.webp",
     description:
       "Secure customer portals that provide users with access to orders, invoices, documents, support requests, and account information.",
     features: [
@@ -754,7 +754,7 @@ const webCategories = [
   {
     id: 44,
     title: "Employee Portal",
-    image: "/images/web-categories/employee-portal.png",
+    image: "/images/web-categories/employee-portal.webp",
     description:
       "Secure employee portals for accessing company resources, attendance, leave requests, tasks, documents, and internal information.",
     features: [
@@ -769,7 +769,7 @@ const webCategories = [
   {
     id: 45,
     title: "Admin Dashboard Development",
-    image: "/images/web-categories/admin-dashboard.png",
+    image: "/images/web-categories/admin-dashboard.webp",
     description:
       "Powerful administrative dashboards that provide centralized control over users, content, transactions, analytics, and business operations.",
     features: [
@@ -784,7 +784,7 @@ const webCategories = [
   {
     id: 46,
     title: "SaaS Web Application",
-    image: "/images/web-categories/saas.png",
+    image: "/images/web-categories/saas.webp",
     description:
       "Scalable Software-as-a-Service platforms with subscription management, user accounts, dashboards, billing, and cloud-based architecture.",
     features: [
@@ -799,7 +799,7 @@ const webCategories = [
   {
     id: 47,
     title: "AI-Powered Web Application",
-    image: "/images/web-categories/ai.png",
+    image: "/images/web-categories/ai.webp",
     description:
       "Intelligent web applications using AI for automation, content generation, search, recommendations, document processing, and business workflows.",
     features: [
@@ -814,7 +814,7 @@ const webCategories = [
   {
     id: 48,
     title: "AI Chatbot Website",
-    image: "/images/web-categories/chatbot.png",
+    image: "/images/web-categories/chatbot.webp",
     description:
       "AI-powered chatbot solutions that provide automated customer support, answer questions, generate leads, and assist website visitors.",
     features: [
@@ -829,7 +829,7 @@ const webCategories = [
   {
     id: 49,
     title: "Cloud-Based Web Application",
-    image: "/images/web-categories/cloud.png",
+    image: "/images/web-categories/cloud.webp",
     description:
       "Cloud-ready web applications designed for scalability, secure data storage, real-time synchronization, availability, and remote access.",
     features: [
@@ -844,7 +844,7 @@ const webCategories = [
   {
     id: 50,
     title: "Custom Web Application",
-    image: "/images/web-categories/custom-web.png",
+    image: "/images/web-categories/custom-web.webp",
     description:
       "Fully customized web applications developed around your unique business processes, requirements, workflows, users, and future growth plans.",
     features: [
