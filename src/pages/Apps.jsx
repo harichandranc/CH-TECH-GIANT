@@ -679,33 +679,27 @@ const Apps = () => {
                       : app.description}
 
                   </p>
-
                   
                   {/* ACTION BUTTONS */}
 
-                  <div
-                    className={`grid ${
-                      app.apk
-                        ? "grid-cols-2"
-                        : "grid-cols-1"
-                    } gap-4 mt-8`}
-                  >
-
+                  <div className="mt-8 flex justify-center">
                     <a
                       href={app.playStore}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-center gap-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black font-bold h-12 transition duration-300 shadow-lg shadow-cyan-500/30"
+                      className="flex w-full max-w-none items-center justify-center gap-2
+                        h-14 px-6
+                        rounded-xl
+                        bg-cyan-500 hover:bg-cyan-400
+                        text-black font-bold
+                        whitespace-nowrap
+                        transition duration-300
+                        shadow-lg shadow-cyan-500/30"
                     >
-
-                      <FaGooglePlay />
-
+                      <FaGooglePlay className="shrink-0" />
                       {t.googlePlay}
-
                     </a>
-
                   </div>
-
                 </div>
 
                 {/* HOVER GLOW */}
