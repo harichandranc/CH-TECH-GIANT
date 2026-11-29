@@ -23,7 +23,6 @@ const apps = [
     image: "/projects/worldclock.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.worldclock",
-    apk: "http://147.93.110.58:8080/WorldClock.apk",
   },
 
   {
@@ -50,7 +49,6 @@ const apps = [
     image: "/projects/fileconverter.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.everything_converter",
-    apk: "http://147.93.110.58:8080/FileConverter.apk",
   },
 
   {
@@ -77,7 +75,6 @@ const apps = [
     image: "/projects/filerenamer.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.file_name_cleaner",
-    apk: "http://147.93.110.58:8080/BulkFileRenamer.apk",
   },
 
   {
@@ -104,7 +101,6 @@ const apps = [
     image: "/projects/webcodshop.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.webcodshop",
-    apk: null,
   },
 
   {
@@ -131,7 +127,6 @@ const apps = [
     image: "/projects/invoicemaker.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.invoice_generator_app",
-    apk: "http://147.93.110.58:8080/InvoiceMaker.apk",
   },
 
   {
@@ -158,7 +153,6 @@ const apps = [
     image: "/projects/cgpacalculator.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.ch_cgpa_sgpa_calculator",
-    apk: "http://147.93.110.58:8080/CGPASGPACalculator.apk",
   },
 
   
@@ -186,7 +180,6 @@ const apps = [
   image: "/projects/allinone.webp",
   playStore:
     "https://play.google.com/store/apps/details?id=com.chtechgiant.all_in_one_converter",
-  apk: null,
 },
 
 
@@ -203,18 +196,17 @@ const apps = [
     },
     category: "Productivity",
     description: {
-      en: "Convert any image format to PDF.",
-      zh: "将任何图片格式快速转换为 PDF 文件。",
-      es: "Convierte cualquier formato de imagen a un archivo PDF de forma rápida y sencilla.",
-      pt: "Converta qualquer formato de imagem para um arquivo PDF de forma rápida e fácil.",
-      de: "Konvertieren Sie jedes Bildformat schnell und einfach in eine PDF-Datei.",
-      ko: "모든 이미지 형식을 빠르고 간편하게 PDF 파일로 변환하세요.",
-      ja: "あらゆる画像形式をすばやく簡単にPDFファイルへ変換できます。",
+      en: "Convert images into high-quality PDF documents quickly and easily. Combine multiple images into a single PDF file.",
+      zh: "快速轻松地将图片转换为高质量的 PDF 文档。将多张图片合并为一个 PDF 文件。",
+      es: "Convierte imágenes en documentos PDF de alta calidad de forma rápida y sencilla. Combina varias imágenes en un solo archivo PDF.",
+      pt: "Converta imagens em documentos PDF de alta qualidade de forma rápida e fácil. Combine várias imagens em um único arquivo PDF.",
+      de: "Konvertieren Sie Bilder schnell und einfach in hochwertige PDF-Dokumente. Fassen Sie mehrere Bilder in einer einzigen PDF-Datei zusammen.",
+      ko: "이미지를 빠르고 간편하게 고품질 PDF 문서로 변환하세요. 여러 이미지를 하나의 PDF 파일로 결합할 수 있습니다.",
+      ja: "画像をすばやく簡単に高品質なPDFドキュメントに変換できます。複数の画像を1つのPDFファイルにまとめられます。",
     },
     image: "/projects/img2pdf.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.image_to_pdf_converter",
-    apk: "http://147.93.110.58:8080/ImageToPDFConverter.apk",
   },
 
   {
@@ -241,7 +233,6 @@ const apps = [
     image: "/projects/pdf_lock_unlock.webp",
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.pdf_lock_unlock",
-    apk: "http://147.93.110.58:8080/PDFLockUnlock.apk",
   },
 ];
 
