@@ -53,6 +53,7 @@ import PDFLockUnlockPrivacyPolicyChinese from "./pages/apps/PdfLockUnlockPrivacy
 import WebCodshopPrivacyPolicy from "./pages/apps/WebCodshopPrivacyPolicy";
 import WebCodshopPrivacyPolicyChinese from "./pages/apps/WebCodshopPrivacyPolicyChinese";
 import AllInOneConverterPrivacyPolicy from "./pages/apps/AllInOneConverterPrivacyPolicy";
+import AllDocumentViewerPrivacyPolicy from "./pages/apps/AllDocumentViewerPrivacyPolicy";
 
 import CGPASGPATerms from "./pages/apps/CGPASGPATerms";
 import WebCodshopTerms from "./pages/apps/WebCodshopTerms";
@@ -62,6 +63,8 @@ import WorldClockTerms from "./pages/apps/WorldClockTerms";
 import PDFLockUnlockTerms from "./pages/apps/PDFLockUnlockTerms";
 import InvoiceMakerTerms from "./pages/apps/InvoiceMakerTerms";
 import ImageToPDFTerms from "./pages/apps/ImageToPDFTerms";
+import AllInOneConverterTerms from "./pages/apps/AllInOneConverterTerms";
+import AllDocumentViewerTerms from "./pages/apps/AllDocumentViewerTerms";
 
 import FlutterDevelopment from "./pages/services/app-development/FlutterDevelopment";
 import AndroidDevelopment from "./pages/services/app-development/AndroidDevelopment";
@@ -363,12 +366,23 @@ function App() {
               path="/apps/web-codshop/delete-account"
               element={<WebCodshopDeleteAccount />}
             />
+
+            <Route
+              path="/apps/all-document-viewer/privacy-policy"
+              element={<AllDocumentViewerPrivacyPolicy />}
+            />
             
+
             {/* APP terms conditions-PAGES */}
 
             <Route
-              path="/apps/all-in-one-converter/privacy-policy"
-              element={<AllInOneConverterPrivacyPolicy />}
+              path="/apps/all-document-viewer/terms"
+              element={<AllDocumentViewerTerms />}
+            />
+
+            <Route
+              path="/apps/all-in-one-converter/terms"
+              element={<AllInOneConverterTerms />}
             />
 
             <Route
