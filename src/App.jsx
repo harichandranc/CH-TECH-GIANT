@@ -55,6 +55,7 @@ import WebCodshopPrivacyPolicyChinese from "./pages/apps/WebCodshopPrivacyPolicy
 import AllInOneConverterPrivacyPolicy from "./pages/apps/AllInOneConverterPrivacyPolicy";
 import AllDocumentViewerPrivacyPolicy from "./pages/apps/AllDocumentViewerPrivacyPolicy";
 import ImageCompressorPrivacyPolicy from "./pages/apps/ImageCompressorPrivacyPolicy";
+import FileRenamerProPrivacyPolicy from "./pages/apps/FileRenamerProPrivacyPolicy";
 
 import CGPASGPATerms from "./pages/apps/CGPASGPATerms";
 import WebCodshopTerms from "./pages/apps/WebCodshopTerms";
@@ -67,6 +68,7 @@ import ImageToPDFTerms from "./pages/apps/ImageToPDFTerms";
 import AllInOneConverterTerms from "./pages/apps/AllInOneConverterTerms";
 import AllDocumentViewerTerms from "./pages/apps/AllDocumentViewerTerms";
 import ImageCompressorTerms from "./pages/apps/ImageCompressorTerms";
+import FileRenamerProTerms from "./pages/apps/FileRenamerProTerms";
 
 import FlutterDevelopment from "./pages/services/app-development/FlutterDevelopment";
 import AndroidDevelopment from "./pages/services/app-development/AndroidDevelopment";
@@ -378,6 +380,11 @@ function App() {
               path="/apps/image-compressor/privacy-policy"
               element={<ImageCompressorPrivacyPolicy />}
             />
+
+            <Route
+              path="/apps/file-renamer-pro/privacy-policy"
+              element={<FileRenamerProPrivacyPolicy />}
+            />
             
 
             {/* APP terms conditions-PAGES */}
@@ -435,6 +442,11 @@ function App() {
             <Route
               path="/apps/image-compressor/terms"
               element={<ImageCompressorTerms />}
+            />
+
+            <Route
+              path="/apps/file-renamer-pro/terms"
+              element={<FileRenamerProTerms />}
             />
 
 
