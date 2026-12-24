@@ -1,7 +1,7 @@
 
 import { motion } from "framer-motion";
 
-const FileRenamerTerms = () => {
+const FileRenamerProTerms = () => {
   const sections = [
     {
       title: "1. Acceptance of Terms",
@@ -292,4 +292,4 @@ const FileRenamerTerms = () => {
   );
 };
 
-export default FileRenamerTerms;
+export default FileRenamerProTerms;
