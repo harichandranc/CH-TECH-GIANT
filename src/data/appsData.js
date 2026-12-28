@@ -241,6 +241,54 @@ const apps = [
     playStore:
       "https://play.google.com/store/apps/details?id=com.chtechgiant.pdf_lock_unlock",
   },
+  {
+    id: 10,
+    title: {
+      en: "Image Compressor",
+      zh: "图片压缩器",
+      es: "Compresor de imágenes",
+      pt: "Compressor de imagens",
+      de: "Bildkomprimierer",
+      ko: "이미지 압축기",
+      ja: "画像圧縮ツール",
+    },
+    category: "Utilities",
+    description: {
+      en: "Compress images to reduce file size while maintaining good image quality. Optimize your photos for easier storage and sharing with a simple, easy-to-use image compression tool. Enjoy an ad-free experience.",
+      zh: "压缩图片以减小文件大小，同时保持良好的图像质量。使用简单易用的图片压缩工具优化照片，方便存储和分享。享受无广告体验。",
+      es: "Comprime imágenes para reducir el tamaño de los archivos manteniendo una buena calidad. Optimiza tus fotos para almacenarlas y compartirlas fácilmente con una herramienta sencilla y fácil de usar. Disfruta de una experiencia sin anuncios.",
+      pt: "Comprima imagens para reduzir o tamanho dos arquivos mantendo uma boa qualidade. Otimize suas fotos para armazenar e compartilhar com facilidade usando uma ferramenta simples e fácil de usar. Aproveite uma experiência sem anúncios.",
+      de: "Komprimieren Sie Bilder, um die Dateigröße zu reduzieren und dabei eine gute Bildqualität beizubehalten. Optimieren Sie Ihre Fotos für eine einfachere Speicherung und Weitergabe mit einem benutzerfreundlichen Bildkomprimierungstool. Genießen Sie eine werbefreie Nutzung.",
+      ko: "좋은 이미지 품질을 유지하면서 파일 크기를 줄이도록 이미지를 압축하세요. 간편하고 사용하기 쉬운 이미지 압축 도구로 사진을 최적화하여 저장과 공유를 편리하게 하세요. 광고 없는 환경을 이용할 수 있습니다.",
+      ja: "画像の品質を保ちながらファイルサイズを小さくできます。使いやすい画像圧縮ツールで写真を最適化し、保存や共有を簡単にしましょう。広告なしで利用できます。",
+    },
+    image: "/projects/image_compressor.webp",
+    playStore: "https://play.google.com/store/apps/details?id=com.chtechgiant.image_compressor",
+  },
+  {
+    id: 11,
+    title: {
+      en: "All Document Viewer",
+      zh: "全能文档查看器",
+      es: "Visor de documentos",
+      pt: "Visualizador de documentos",
+      de: "Dokumentenbetrachter",
+      ko: "올인원 문서 뷰어",
+      ja: "オールインワン文書ビューア",
+    },
+    category: "Utilities",
+    description: {
+      en: "View PDF, Word, Excel, PowerPoint, and text files in one convenient app. Open and read your documents offline without an internet connection. Enjoy a simple document viewer with no ads.",
+      zh: "在一个便捷的应用中查看 PDF、Word、Excel、PowerPoint 和文本文件。无需连接互联网即可离线打开和阅读文档。享受简单易用的无广告文档查看体验。",
+      es: "Abre y consulta archivos PDF, Word, Excel, PowerPoint y de texto en una sola aplicación. Lee tus documentos sin conexión a Internet. Disfruta de un visor de documentos sencillo y sin anuncios.",
+      pt: "Visualize arquivos PDF, Word, Excel, PowerPoint e texto em um único aplicativo. Abra e leia seus documentos offline, sem conexão com a internet. Aproveite um visualizador de documentos simples e sem anúncios.",
+      de: "Öffnen und lesen Sie PDF-, Word-, Excel-, PowerPoint- und Textdateien in einer praktischen App. Greifen Sie ohne Internetverbindung offline auf Ihre Dokumente zu. Genießen Sie einen einfachen Dokumentenbetrachter ohne Werbung.",
+      ko: "하나의 편리한 앱에서 PDF, Word, Excel, PowerPoint 및 텍스트 파일을 열고 확인하세요. 인터넷 연결 없이 문서를 오프라인으로 읽을 수 있습니다. 광고 없는 간편한 문서 뷰어를 이용해 보세요.",
+      ja: "PDF、Word、Excel、PowerPoint、テキストファイルを1つの便利なアプリで表示できます。インターネット接続なしで文書をオフラインで開いて読めます。広告のないシンプルな文書ビューアをご利用ください。",
+    },
+    image: "/projects/all_document_viewer.webp",
+    playStore: "https://play.google.com/store/apps/details?id=com.chtechgiant.all_document_viewer",
+  },
 ];
 
 export default apps;
