@@ -1725,10 +1725,20 @@ const pt = {
           "Explore nossa coleção de livros e recursos educacionais.",
       },
       inventoryManagementSystem: {
-  title: "Sistema de Gestão de Inventário",
-  description:
-    "Gira produtos, níveis de stock, vendas, compras, fornecedores e o desempenho do seu negócio com um sistema completo de gestão de inventário.",
-},
+        title: "Sistema de Gestão de Inventário",
+        description:
+          "Gira produtos, níveis de stock, vendas, compras, fornecedores e o desempenho do seu negócio com um sistema completo de gestão de inventário.",
+      },
+      ImageCompressor: {
+        title: "Compressor de Imagens",
+        description:
+          "Comprima imagens para economizar espaço de armazenamento e reduzir o tamanho dos arquivos mantendo uma boa qualidade. Utilize esta ferramenta fácil de usar e sem anúncios.",
+      },
+      AllDocumentViewer: {
+        title: "All Document Viewer",
+        description:
+          "Abra e leia arquivos PDF, Word, Excel, PowerPoint e texto em um único aplicativo. Acesse seus documentos offline, sem conexão com a internet, e aproveite uma experiência sem anúncios.",
+      },
     },
   },
   // =========================

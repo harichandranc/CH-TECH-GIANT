@@ -1706,15 +1706,25 @@ const zh = {
           "将图片转换为高质量 PDF 文件。",
       },
       BookPortfolio: {
-  title: "图书作品集",
-  description:
-    "探索我们的图书和教育资源合集。",
-},
-inventoryManagementSystem: {
-  title: "库存管理系统",
-  description:
-    "通过全面的库存管理系统，高效管理产品、库存水平、销售、采购、供应商和业务绩效。",
-},
+        title: "图书作品集",
+        description:
+          "探索我们的图书和教育资源合集。",
+      },
+      inventoryManagementSystem: {
+        title: "库存管理系统",
+        description:
+          "通过全面的库存管理系统，高效管理产品、库存水平、销售、采购、供应商和业务绩效。",
+      },
+      ImageCompressor: {
+        title: "图片压缩器",
+        description:
+          "压缩图片以节省存储空间并减小文件大小，同时保持良好的图像质量。使用简单易用的图片压缩工具，享受无广告体验。",
+      },
+      AllDocumentViewer: {
+        title: "All Document Viewer",
+        description:
+          "在一个应用中打开和阅读 PDF、Word、Excel、PowerPoint 和文本文件。无需连接互联网即可离线查看文档，享受无广告体验。",
+      },
     },
   },
   // =========================

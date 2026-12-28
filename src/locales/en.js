@@ -1726,6 +1726,16 @@ const en = {
         description:
           "Manage products, stock levels, sales, purchases, suppliers, and business performance with a comprehensive inventory management system.",
       },
+      ImageCompressor: {
+        title: "Image Compressor",
+        description:
+          "Compress images without losing quality for faster uploads and optimized storage without ads.",
+      },
+      AllDocumentViewer: {
+        title: "All Document Viewer",
+        description:
+          "View all types of documents including PDF, Word, Excel, PowerPoint without ads.",
+      },
     },
   },
   // =========================

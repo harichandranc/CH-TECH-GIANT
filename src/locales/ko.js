@@ -1721,10 +1721,20 @@ const ko = {
           "도서와 교육 자료 컬렉션을 살펴보세요.",
       },
       inventoryManagementSystem: {
-  title: "재고 관리 시스템",
-  description:
-    "종합적인 재고 관리 시스템으로 제품, 재고 수준, 판매, 구매, 공급업체 및 비즈니스 성과를 효율적으로 관리하세요.",
-},
+        title: "재고 관리 시스템",
+        description:
+          "종합적인 재고 관리 시스템으로 제품, 재고 수준, 판매, 구매, 공급업체 및 비즈니스 성과를 효율적으로 관리하세요.",
+      },
+      ImageCompressor: {
+        title: "이미지 압축기",
+        description:
+          "이미지 품질을 유지하면서 파일 크기를 줄이세요. 간편하고 사용하기 쉬운 이미지 압축 도구를 광고 없이 이용할 수 있습니다.",
+      },
+      AllDocumentViewer: {
+        title: "All Document Viewer",
+        description:
+          "PDF, Word, Excel, PowerPoint 및 텍스트 파일을 하나의 앱에서 열고 읽으세요. 인터넷 연결 없이 오프라인으로 이용할 수 있으며 광고가 없습니다.",
+      },
     },
   },
   // =========================

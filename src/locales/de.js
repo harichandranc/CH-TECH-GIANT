@@ -1727,6 +1727,16 @@ const de = {
         description:
           "Verwalten Sie Produkte, Lagerbestände, Verkäufe, Einkäufe, Lieferanten und Ihre Geschäftsleistung mit einem umfassenden Bestandsverwaltungssystem.",
       },
+      ImageCompressor: {
+        title: "Bildkompressor",
+        description:
+          "Komprimieren Sie Bilder, um Speicherplatz zu sparen und die Dateigröße bei guter Bildqualität zu reduzieren. Nutzen Sie das benutzerfreundliche Bildkomprimierungstool ohne Werbung.",
+      },
+      AllDocumentViewer: {
+        title: "All Document Viewer",
+        description:
+          "Öffnen und lesen Sie PDF-, Word-, Excel-, PowerPoint- und Textdateien in einer App. Nutzen Sie Ihre Dokumente offline ohne Internetverbindung und genießen Sie eine werbefreie Nutzung.",
+      },
     },
   },
   // =========================

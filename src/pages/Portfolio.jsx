@@ -84,10 +84,16 @@ const projects = [
     link: "https://play.google.com/store/apps/details?id=com.chtechgiant.image_to_pdf_converter&pcampaignid=web_share",
   },
   {
-    key: "BookPortfolio",
-    category: "books",
-    image: "images/books/thumbnail.webp",
-    link: "https://chtechgiant.com/book-portfolio",
+    key: "ImageCompressor",
+    category: "app",
+    image: "/projects/image_compressor.webp",
+    link: "https://play.google.com/store/apps/details?id=com.chtechgiant.image_compressor&pcampaignid=web_share",
+  },
+  {
+    key: "AllDocumentViewer",
+    category: "app",
+    image: "/projects/all_document_viewer.webp",
+    link: "https://play.google.com/store/apps/details?id=com.chtechgiant.all_document_viewer&pcampaignid=web_share",
   },
 ];
 
